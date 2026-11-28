@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: "%s | Chamboko Brick Supply"
   },
   description:
-    "Source bricks, sand and construction stones from Chamboko Brick Supply in Mt Hampden, Westgate, Zimbabwe. Ask about pavers and arrange delivery to your site.",
+    "Buy quality bricks, pavers, sand and construction stones in Harare, Mt Hampden and Westgate, Zimbabwe. Chamboko Brick Supply offers brick supply, paving enquiries and site delivery quotes.",
   applicationName: "Chamboko Brick Supply",
   icons: {
     icon: "/images/cbs-logo-transparent.png",
@@ -34,7 +34,21 @@ export const metadata: Metadata = {
     "sand suppliers Harare",
     "quarry dust Zimbabwe",
     "brick delivery Zimbabwe",
-    "construction materials delivery"
+    "construction materials delivery",
+    "brick suppliers Harare Zimbabwe",
+    "bricks for sale Mt Hampden",
+    "building materials Westgate Harare",
+    "construction supplies Harare",
+    "concrete pavers Zimbabwe",
+    "paving blocks Harare",
+    "driveway paving materials",
+    "yard paving solutions Zimbabwe",
+    "pitsand and riversand suppliers",
+    "quarry dust and 3/4 stones",
+    "building sand delivery Harare",
+    "brick delivery Mt Hampden",
+    "site material transport Zimbabwe",
+    "residential and commercial building materials"
   ],
   openGraph: {
     type: "website",
@@ -60,6 +74,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     description:
       "Supplier of bricks, sand and construction stones in Mt Hampden, Westgate, Zimbabwe. Pavers and delivery enquiries are welcome.",
     telephone: "+263786983153",
+    areaServed: ["Mt Hampden", "Westgate", "Harare", "Zimbabwe"],
     address: {
       "@type": "PostalAddress",
       addressLocality: "Mount Hampden",
