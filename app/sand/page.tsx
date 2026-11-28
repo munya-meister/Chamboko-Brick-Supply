@@ -32,7 +32,7 @@ export default function SandPage() {
       <div className="pavers-intro"><span className="eyebrow">Materials catalogue</span><h2>Choose the material your project needs.</h2><p>Browse our listed sand and aggregate options. Prices are indicative of the supplied list, quoted per cubic, and should be reconfirmed before ordering. Material suitability and availability depend on the intended application.</p></div>
       <div className="catalogue-grid">{aggregates.map((item) => <article className="catalogue-card" key={item.name}>
         <div className="catalogue-image"><img src={"/images/" + item.image} alt={item.name + " construction aggregate"} loading="lazy"/><span>{item.tag}</span></div>
-        <div className="catalogue-card-copy"><h3>{item.name}</h3><p>{item.description}</p><div className="catalogue-price">{item.price}<small> / cubic</small></div></div>
+        <div className="catalogue-card-copy"><h3>{item.name}</h3><p>{item.description}</p><div className="catalogue-price">{item.price}<small> / cubic</small></div><Link className="catalogue-card-action" href={"/#quote"}>Enquire about {item.name} <ArrowRight size={15}/></Link></div>
       </article>)}</div>
       <p className="catalogue-note">Add your own photographs to <code>public/images/</code> using the exact filenames shown in the README.</p>
       <div className="catalogue-bottom-cta"><div><span className="eyebrow">Materials & transport</span><h2>Get a quotation for your site.</h2><p>Tell us the material, quantity and delivery location. Transport is calculated according to distance, so include your suburb or project location.</p></div><Link className="btn btn-primary" href="/#quote">Request a quotation <ArrowRight size={16}/></Link></div>
