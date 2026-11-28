@@ -64,15 +64,21 @@ export default function Home() {
 
       <main>
         <section className="hero">
-          <div className="container hero-content">
-            <span className="eyebrow">Your building materials partner</span>
-            <h1>Build with confidence.<br/><span>We'll deliver.</span></h1>
-            <p>Source bricks, sand and construction stones from Chamboko Brick Supply. Get straightforward quotations and arrange delivery to your construction site, with transport calculated according to distance.</p>
-            <div className="hero-actions">
-              <a className="btn btn-primary" href="#products">Explore Products <ArrowRight size={17}/></a>
-              <a className="btn btn-outline" href="#quote">Request a Quotation</a>
+          <div className="container hero-layout">
+            <div className="hero-content">
+              <span className="eyebrow">Your building materials partner</span>
+              <h1>Build with confidence.<br/><span>We'll deliver.</span></h1>
+              <p>Bricks, pavers, sand and construction stones for projects of every scale. Get a clear materials quotation and arrange delivery directly to your site.</p>
+              <div className="hero-actions">
+                <a className="btn btn-primary" href="#products">Explore Products <ArrowRight size={17}/></a>
+                <a className="btn btn-outline" href="#quote">Request a Quotation</a>
+              </div>
+              <div className="hero-note">Mt Hampden, Westgate · Delivery available · Cash on delivery</div>
             </div>
-            <div className="hero-note">Based in Mt Hampden, Westgate · Delivery available · Cash on delivery advertised</div>
+            <div className="hero-visual">
+              <img src="https://images.unsplash.com/photo-1590725140246-20ac139c7f9a?auto=format&fit=crop&w=1400&q=90" alt="Stacked construction bricks ready for building projects" fetchPriority="high"/>
+              <div className="hero-image-caption"><strong>Materials for the next stage.</strong><span>Bricks • Aggregates • Paving</span></div>
+            </div>
           </div>
         </section>
 
