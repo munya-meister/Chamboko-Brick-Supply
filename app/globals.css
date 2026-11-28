@@ -41,10 +41,9 @@ img { max-width: 100%; }
 .topline { display: flex; justify-content: space-between; align-items: center; padding: 9px 0; color: #d9d7d1; font-size: .78rem; border-bottom: 1px solid rgba(255,255,255,.1); }
 .topline a { color: white; }
 .navbar { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.brand { display: flex; align-items: center; gap: 12px; }
-.brand-mark { width: 42px; height: 42px; display: grid; place-items: center; background: var(--terracotta); color: white; font: 800 1.15rem 'Manrope', sans-serif; transform: rotate(-4deg); }
-.brand-name { font: 800 1rem 'Manrope', sans-serif; letter-spacing: .04em; }
-.brand-name span { display: block; color: #e5a184; font-size: .67rem; letter-spacing: .2em; }
+.brand { display: flex; align-items: center; gap: 12px; flex: 0 0 auto; }
+.brand-logo { display: block; width: clamp(150px, 18vw, 218px); height: 64px; object-fit: contain; object-position: left center; }
+
 .nav-links { display: flex; align-items: center; gap: 27px; color: #e7e5df; font-size: .88rem; }
 .nav-links a:hover { color: #e5a184; }
 .hero { min-height: calc(100svh - 76px); display: flex; align-items: center; overflow: hidden; position: relative; isolation: isolate; color: #fffaf2; background: linear-gradient(90deg,rgba(15,22,28,.82) 0%,rgba(22,29,34,.64) 52%,rgba(22,29,34,.22) 100%),linear-gradient(0deg,rgba(12,17,21,.38),rgba(12,17,21,.08)),url('/images/hero-bg.jpg') center 54%/cover no-repeat; }
