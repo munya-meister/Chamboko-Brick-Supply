@@ -1,9 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, CarFront, Building2, Footprints, Trees, MessageCircle, PackageCheck } from "lucide-react";
-
-const phone = "263786983153";
-const whatsapp = "https://wa.me/" + phone + "?text=" + encodeURIComponent("Hello Chamboko Brick Supply, I would like to explore your paving options. Please share available paver styles, colours, specifications and prices.");
+import { ArrowRight, CarFront, Building2, Footprints, Trees } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Pavers & Paving Solutions in Harare, Zimbabwe",
@@ -69,7 +66,6 @@ export default function PaversPage() {
           </div>
           <div className="paver-style-grid">
             {paverStyles.map((paver) => {
-              const enquiry = "Hello Chamboko Brick Supply, I am interested in " + paver.name + ". Please let me know if it is available, along with sizes, colours and pricing.";
               return <article className="paver-style-card" key={paver.name}>
                 <div className="paver-style-image">
                   <img src={"/images/" + paver.image} alt={paver.name + " paving style"} loading="lazy" />
