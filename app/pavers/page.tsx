@@ -45,7 +45,7 @@ export default function PaversPage() {
           <nav className="nav-links" aria-label="Main navigation">
             <Link href="/#products">Bricks</Link><Link href="/#aggregates">Sand & Stones</Link><Link href="/pavers">Pavers</Link><Link href="/#delivery">Delivery</Link><Link href="/#about">About</Link>
           </nav>
-          <a className="btn btn-primary" href={whatsapp}>Ask about Pavers <ArrowRight size={16}/></a>
+          <Link className="text-link" href="/#quote">Request a quotation <ArrowRight size={15}/></Link>
         </div>
       </header>
 
@@ -54,7 +54,7 @@ export default function PaversPage() {
           <span className="eyebrow" style={{color:"#ffd0a0"}}>Chamboko paving solutions</span>
           <h1>Give your outdoor spaces a better finish.</h1>
           <p>Explore paving ideas for driveways, yards, walkways and patios. Talk to Chamboko Brick Supply about the paver styles, colours, specifications and quantities available for your project.</p>
-          <a className="btn btn-primary" href={whatsapp}>Explore available pavers <MessageCircle size={16}/></a>
+          <Link className="btn btn-primary" href="/#quote">Request a paver quotation <ArrowRight size={16}/></Link>
         </div>
       </section>
 
@@ -78,7 +78,7 @@ export default function PaversPage() {
                 <div className="paver-style-copy">
                   <h3>{paver.name}</h3>
                   <p>{paver.description}</p>
-                  <a href={"https://wa.me/" + phone + "?text=" + encodeURIComponent(enquiry)}>Enquire about this style <ArrowRight size={15}/></a>
+                  <span className="paver-style-detail">Ask about sizes, colours and availability in your quotation.</span>
                 </div>
               </article>;
             })}
@@ -107,7 +107,7 @@ export default function PaversPage() {
               <h2>Want to see the pavers currently available?</h2>
               <p>Send us your project location, the area you want to pave and any preferred look or colour. We can discuss available styles, quantities, pricing and delivery arrangements. Availability and prices are confirmed when you enquire.</p>
             </div>
-            <a className="btn btn-primary" href={whatsapp}>Request paver options <ArrowRight size={16}/></a>
+            <Link className="btn btn-primary" href="/#quote">Request paver options <ArrowRight size={16}/></Link>
           </div>
         </div>
       </section>
