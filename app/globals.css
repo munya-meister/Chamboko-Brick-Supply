@@ -89,7 +89,7 @@ img { max-width: 100%; }
 .delivery-copy { padding: clamp(32px, 6vw, 75px); }
 .delivery-copy h2 { margin: 14px 0; font: 800 clamp(2rem,4vw,3.5rem)/1.05 'Manrope', sans-serif; letter-spacing: -.05em; }
 .delivery-copy p { color: #d0d0c9; line-height: 1.8; }
-.delivery-image { min-height: 390px; background: url('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1100&q=85') center/cover; }
+.delivery-image { min-height: 390px; background-position: center; background-size: cover; background-repeat: no-repeat; }\n.paving-image { background-image: url('/images/paving-solutions.jpg'); }\n.transport-image { background-image: url('/images/transport-delivery.jpg'); }
 .feature-list { display: grid; gap: 13px; margin: 25px 0; color: #e7e5df; }
 .feature-list span::before { content: '✓'; color: #e18b65; font-weight: 900; margin-right: 10px; }
 .material-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; }
