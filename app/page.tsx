@@ -146,7 +146,7 @@ export default function Home() {
                 <span className="eyebrow">Paving solutions</span>
                 <h2>Planning a driveway, yard or outdoor space?</h2>
                 <p>Ask Chamboko Brick Supply about paver options for your project. Contact us to confirm available styles, specifications, quantities and current pricing.</p>
-                <a className="btn btn-primary" href={"https://wa.me/" + phone + "?text=" + encodeURIComponent("Hello, I would like to enquire about pavers and their availability.")}>Enquire about Pavers <ArrowRight size={16}/></a>
+                <div className="paving-actions"><a className="btn btn-primary" href="/pavers">Explore Paver Options <ArrowRight size={16}/></a><a className="text-link paving-enquire" href={"https://wa.me/" + phone + "?text=" + encodeURIComponent("Hello, I would like to enquire about pavers and their availability.")}>Ask about availability</a></div>
               </div>
               <div className="delivery-image paving-image" role="img" aria-label="Paving solutions and finished outdoor paving"/>
             </div>
