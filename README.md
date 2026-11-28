@@ -46,7 +46,7 @@ Place the following image files in `public/images/`. The website references thes
 - `load-bearing-bricks.jpg` — Load-Bearing Bricks
 - `red-dark-rustic-bricks.jpg` — Red / Dark Rustic Bricks
 - `plum-rustic-bricks.jpg` — Plum Rustic Bricks
-- `blue-rustic-bricks.jpg` — Blue Rustic Bricks
+- `blue-rustic-bricks.jpg` — Blue Rustic Bricks\n- `paving-solutions.jpg` — Paving solutions section\n- `transport-delivery.jpg` — Transport and delivery section
 
 Use the exact filenames and JPG extension, or update the corresponding paths in `app/page.tsx`. Until the files are uploaded, those image locations will show as missing.
 
