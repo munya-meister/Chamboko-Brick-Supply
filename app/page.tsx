@@ -81,11 +81,19 @@ export default function Home() {
         </section>
 
         <section className="trust-strip">
-          <div className="container trust-grid">
-            <div className="trust-item"><PackageCheck size={20}/> Multiple material options</div>
-            <div className="trust-item"><Truck size={20}/> Delivery available</div>
-            <div className="trust-item"><ShieldCheck size={20}/> Zero-deposit offer</div>
-            <div className="trust-item"><MessageCircle size={20}/> Direct WhatsApp quotes</div>
+          <div className="trust-track">
+            <div className="trust-group">
+              <div className="trust-item"><PackageCheck size={20}/> Multiple material options</div>
+              <div className="trust-item"><Truck size={20}/> Delivery available</div>
+              <div className="trust-item"><ShieldCheck size={20}/> Zero-deposit offer</div>
+              <div className="trust-item"><MessageCircle size={20}/> Direct WhatsApp quotes</div>
+            </div>
+            <div className="trust-group" aria-hidden="true">
+              <div className="trust-item"><PackageCheck size={20}/> Multiple material options</div>
+              <div className="trust-item"><Truck size={20}/> Delivery available</div>
+              <div className="trust-item"><ShieldCheck size={20}/> Zero-deposit offer</div>
+              <div className="trust-item"><MessageCircle size={20}/> Direct WhatsApp quotes</div>
+            </div>
           </div>
         </section>
 
