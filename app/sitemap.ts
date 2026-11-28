@@ -5,6 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   if (!siteUrl) return [];
 
   return [
-    { url: siteUrl, lastModified: new Date(), changeFrequency: "weekly", priority: 1 }
+    { url: siteUrl, lastModified: new Date(), changeFrequency: "weekly", priority: 1 },
+    { url: `${siteUrl}/pavers`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.8 }
   ];
 }
