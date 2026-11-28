@@ -51,7 +51,7 @@ export default function Home() {
             <img className="brand-logo" src="/images/cbs-logo-transparent.png" alt="CBS — Chamboko Brick Supply" />
           </a>
           <nav className="nav-links" aria-label="Main navigation">
-            <a href="#products">Bricks</a><a href="#aggregates">Sand & Stones</a><a href="#pavers">Pavers</a><a href="#delivery">Delivery</a><a href="#about">About</a>
+            <a href="/bricks">Bricks</a><a href="/sand">Sand & Stones</a><a href="#pavers">Pavers</a><a href="#delivery">Delivery</a><a href="#about">About</a>
           </nav>
           <a className="btn btn-primary" href="#quote">Get a Quote <ArrowRight size={16}/></a>
         </div>
@@ -65,7 +65,7 @@ export default function Home() {
               <h1>Build with confidence.<br/><span>We'll deliver.</span></h1>
               <p>Bricks, pavers, sand and construction stones for projects of every scale. Get a clear materials quotation and arrange delivery directly to your site.</p>
               <div className="hero-actions">
-                <a className="btn btn-primary" href="#products">Explore Products <ArrowRight size={17}/></a>
+                <a className="btn btn-primary" href="/bricks">Explore Products <ArrowRight size={17}/></a>
                 <a className="btn btn-outline" href="#quote">Request a Quotation</a>
               </div>
               <div className="hero-note">Mt Hampden, Westgate · Delivery available · Cash on delivery</div>
@@ -116,7 +116,7 @@ export default function Home() {
                     <p>{product.note}</p>
                     <div className="product-bottom">
                       <div className="price">{product.price}<small>{product.unit}</small></div>
-                      <button className="text-link" onClick={() => enquire(product.name)}>Enquire <ArrowRight size={14}/></button>
+                      <a className="text-link" href="/bricks">View details <ArrowRight size={14}/></a>
                     </div>
                   </div>
                 </article>
@@ -131,10 +131,10 @@ export default function Home() {
             <div className="section-heading">
               <span className="eyebrow">Sand & aggregates</span>
               <h2>More of what your project needs.</h2>
-              <p>Get in touch for sand and stone requirements, quantities and transport arrangements.</p>
+              <p>Explore sand and aggregates commonly used for foundations, concrete, plastering, paving and site preparation.</p><a className="text-link catalogue-link" href="/sand">Explore sand & aggregates <ArrowRight size={15}/></a>
             </div>
             <div className="material-grid">
-              {materials.map((item) => <article className="material-card" key={item.name}><h3>{item.name}</h3><strong>{item.price}</strong><small>{item.unit}</small><button className="text-link" style={{marginTop:18}} onClick={() => enquire(item.name)}>Request price <ArrowRight size={14}/></button></article>)}
+              {materials.map((item) => <article className="material-card" key={item.name}><h3>{item.name}</h3><strong>{item.price}</strong><small>{item.unit}</small></article>)}
             </div>
           </div>
         </section>
@@ -146,7 +146,7 @@ export default function Home() {
                 <span className="eyebrow">Paving solutions</span>
                 <h2>Planning a driveway, yard or outdoor space?</h2>
                 <p>Ask Chamboko Brick Supply about paver options for your project. Contact us to confirm available styles, specifications, quantities and current pricing.</p>
-                <div className="paving-actions"><a className="btn btn-primary" href="/pavers">Explore Paver Options <ArrowRight size={16}/></a><a className="text-link paving-enquire" href={"https://wa.me/" + phone + "?text=" + encodeURIComponent("Hello, I would like to enquire about pavers and their availability.")}>Ask about availability</a></div>
+                <div className="paving-actions"><a className="btn btn-primary" href="/pavers">Explore Paver Options <ArrowRight size={16}/></a></div>
               </div>
               <div className="delivery-image paving-image" role="img" aria-label="Paving solutions and finished outdoor paving"/>
             </div>
@@ -221,8 +221,8 @@ export default function Home() {
       <footer className="footer">
         <div className="container">
           <div className="footer-grid">
-            <div><a className="brand" href="#"><span className="brand-mark">C</span><span className="brand-name">CHAMBOKO<span>BRICK SUPPLY</span></span></a><p>Quality bricks, pavers and construction materials. Delivery available, with transport calculated according to distance.</p></div>
-            <div><h3>Explore</h3><p><a href="#products">Bricks</a><br/><a href="#aggregates">Sand & Stones</a><br/><a href="#pavers">Pavers</a><br/><a href="#delivery">Delivery & Transport</a></p></div>
+            <div><a className="brand" href="/"><img className="brand-logo" src="/images/cbs-logo-transparent.png" alt="Chamboko Brick Supply"/></a><p>Quality bricks, pavers and construction materials. Delivery available, with transport calculated according to distance.</p></div>
+            <div><h3>Explore</h3><p><a href="/bricks">Bricks</a><br/><a href="/sand">Sand & Stones</a><br/><a href="#pavers">Pavers</a><br/><a href="#delivery">Delivery & Transport</a></p></div>
             <div><h3>Contact</h3><p>Mt Hampden, Westgate, Zimbabwe<br/><a href="tel:+263786983153">+263 78 698 3153</a><br/><a href={"https://wa.me/"+phone}>WhatsApp our team</a></p></div>
           </div>
           <div className="footer-bottom">© {new Date().getFullYear()} Chamboko Brick Supply. All rights reserved.</div>
