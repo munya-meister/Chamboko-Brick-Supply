@@ -71,7 +71,13 @@ export default function Home() {
               </div>
               <div className="hero-note">Mt Hampden, Westgate · Delivery available · Cash on delivery</div>
             </div>
-
+            <div className="hero-floating-card">
+              <img src="/images/home-pg-card.jpg" alt="Chamboko building bricks" />
+              <div className="hero-floating-caption">
+                <span>Built for every project</span>
+                <strong>Quality bricks. Ready to build.</strong>
+              </div>
+            </div>
           </div>
         </section>
 
