@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   description:
     "Source bricks, sand and construction stones from Chamboko Brick Supply in Mt Hampden, Westgate, Zimbabwe. Ask about pavers and arrange delivery to your site.",
   applicationName: "Chamboko Brick Supply",
+  icons: { icon: "/images/cbs-logo-transparent.png", apple: "/images/cbs-logo-transparent.png" },
   keywords: [
     "Chamboko Brick Supply",
     "brick suppliers in Zimbabwe",
