@@ -157,3 +157,28 @@ img { max-width: 100%; }
   .footer-grid { grid-template-columns: 1fr; gap: 20px; }
   .whatsapp-float { right: 14px; bottom: 14px; padding: 13px 16px; }
 }
+
+/* Dedicated pavers page */
+.pavers-hero { position: relative; min-height: 510px; display: flex; align-items: center; overflow: hidden; color: #fffaf2; background: linear-gradient(90deg,rgba(18,22,20,.86),rgba(18,22,20,.25)),url('/images/paving-solutions.jpg') center/cover no-repeat; }
+.pavers-hero-content { max-width: 700px; padding: 82px 0; }
+.pavers-hero h1 { margin: 16px 0; font: 800 clamp(2.8rem,6vw,5rem)/1 Manrope,sans-serif; letter-spacing: -.06em; }
+.pavers-hero p { max-width: 620px; color: #f1eae1; line-height: 1.8; font-size: 1.05rem; }
+.pavers-intro { max-width: 760px; margin-bottom: 38px; }
+.pavers-intro h2 { font: 800 clamp(2rem,4vw,3.2rem)/1.08 Manrope,sans-serif; letter-spacing: -.05em; margin: 12px 0; }
+.pavers-intro p { color: var(--muted); line-height: 1.8; }
+.paver-use-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; }
+.paver-use-card { background: white; border: 1px solid var(--line); padding: 26px 22px; min-height: 210px; }
+.paver-use-icon { width: 46px; height: 46px; display: grid; place-items: center; background: #f3e6dc; color: var(--terracotta); border-radius: 50%; margin-bottom: 20px; }
+.paver-use-card h3 { font: 800 1.05rem Manrope,sans-serif; margin: 0 0 9px; }
+.paver-use-card p { color: var(--muted); font-size: .88rem; line-height: 1.7; margin: 0; }
+.pavers-cta { display: grid; grid-template-columns: 1fr auto; gap: 30px; align-items: center; padding: clamp(28px,5vw,55px); background: var(--ink); color: white; }
+.pavers-cta h2 { margin: 0 0 10px; font: 800 clamp(1.7rem,3vw,2.5rem)/1.1 Manrope,sans-serif; }
+.pavers-cta p { margin: 0; max-width: 650px; color: #d0d0c9; line-height: 1.75; }
+.paving-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 18px; margin-top: 22px; }
+.paving-enquire { color: #f3c1a8; }
+.pavers-page .site-header { position: sticky; }
+.pavers-page .brand-logo { width: clamp(145px,17vw,205px); }
+.pavers-breadcrumb { padding: 18px 0; color: var(--muted); font-size: .84rem; }
+.pavers-breadcrumb a { color: var(--terracotta); font-weight: 700; }
+@media (max-width: 850px) { .paver-use-grid { grid-template-columns: repeat(2,1fr); } .pavers-cta { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .pavers-hero { min-height: 440px; } .pavers-hero-content { padding: 60px 0; } .paver-use-grid { grid-template-columns: 1fr; } .paver-use-card { min-height: 0; } .pavers-cta .btn { width: 100%; } }
