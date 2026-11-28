@@ -141,7 +141,7 @@ export default function Home() {
                 <p>Ask Chamboko Brick Supply about paver options for your project. Contact us to confirm available styles, specifications, quantities and current pricing.</p>
                 <a className="btn btn-primary" href={"https://wa.me/" + phone + "?text=" + encodeURIComponent("Hello, I would like to enquire about pavers and their availability.")}>Enquire about Pavers <ArrowRight size={16}/></a>
               </div>
-              <div className="delivery-image" role="img" aria-label="Building materials and construction delivery truck"/>
+              <div className="delivery-image paving-image" role="img" aria-label="Paving solutions and finished outdoor paving"/>
             </div>
           </div>
         </section>
@@ -161,7 +161,7 @@ export default function Home() {
                 </div>
                 <a className="btn btn-light" href="#quote">Calculate my delivery quote <ArrowRight size={16}/></a>
               </div>
-              <div className="delivery-image" role="img" aria-label="Transport truck for building material delivery"/>
+              <div className="delivery-image transport-image" role="img" aria-label="Truck transporting building materials for site delivery"/>
             </div>
           </div>
         </section>
