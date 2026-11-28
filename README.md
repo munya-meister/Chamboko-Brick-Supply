@@ -81,3 +81,14 @@ Add these optional paver photos to `public/images/` using the exact filenames be
 - `grass-grid-pavers.jpg`
 
 The gallery describes common paver styles; it does not confirm current Chamboko stock. Confirm availability, sizes and prices before advertising a style as available.
+
+
+### Dedicated product catalogues
+
+- `/bricks` — Brick Collection
+- `/sand` — Sand & Aggregates
+- `/pavers` — Paving Solutions
+
+The catalogue cards are informational and do not each open WhatsApp. Customers can use the shared quotation form to request prices and include their delivery location.
+
+Add aggregate photographs to `public/images/` using the exact filenames listed above. Prices shown are indicative and must be reconfirmed before orders are accepted.
