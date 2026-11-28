@@ -47,13 +47,20 @@ img { max-width: 100%; }
 .brand-name span { display: block; color: #e5a184; font-size: .67rem; letter-spacing: .2em; }
 .nav-links { display: flex; align-items: center; gap: 27px; color: #e7e5df; font-size: .88rem; }
 .nav-links a:hover { color: #e5a184; }
-.hero { min-height: 650px; display: flex; align-items: center; color: white; background: linear-gradient(90deg, rgba(20,24,21,.94) 0%, rgba(20,24,21,.78) 48%, rgba(20,24,21,.25) 100%), url('https://images.unsplash.com/photo-1590725140246-20ac139c7f9a?auto=format&fit=crop&w=2000&q=85') center/cover; }
-.hero-content { max-width: 720px; padding: 100px 0; }
-.hero h1 { margin: 20px 0; font: 800 clamp(2.8rem, 6.5vw, 5.6rem)/.99 'Manrope', sans-serif; letter-spacing: -.065em; }
+.hero { min-height: 690px; display: flex; align-items: center; overflow: hidden; color: white; background: linear-gradient(115deg,#202321 0%,#292e2a 57%,#3b403a 100%); }
+.hero-layout { display: grid; grid-template-columns: .92fr 1.08fr; align-items: center; gap: clamp(34px,5vw,76px); padding: 64px 0; }
+.hero-content { max-width: 620px; padding: 24px 0; }
+.hero h1 { margin: 20px 0; font: 800 clamp(2.8rem, 5.4vw, 5rem)/.99 'Manrope', sans-serif; letter-spacing: -.065em; }
 .hero h1 span { color: #e18b65; }
-.hero p { max-width: 590px; color: #e0dfd9; font-size: 1.08rem; line-height: 1.85; }
+.hero p { max-width: 540px; color: #e0dfd9; font-size: 1.06rem; line-height: 1.85; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
 .hero-note { margin-top: 34px; color: #d7d4cb; font-size: .82rem; }
+.hero-visual { position: relative; min-height: 510px; height: min(60vw,590px); overflow: hidden; border-radius: 5px; box-shadow: 0 28px 70px #0005; }
+.hero-visual::after { content: ''; position: absolute; inset: 45% 0 0; background: linear-gradient(transparent,rgba(15,18,16,.78)); }
+.hero-visual img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+.hero-image-caption { position: absolute; z-index: 1; left: 28px; right: 28px; bottom: 26px; display: grid; gap: 6px; color: white; }
+.hero-image-caption strong { font: 800 1.35rem 'Manrope',sans-serif; }
+.hero-image-caption span { font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: #f1d7c8; }
 .trust-strip { background: var(--terracotta); color: white; }
 .trust-grid { display: grid; grid-template-columns: repeat(4,1fr); }
 .trust-item { padding: 23px 18px; text-align: center; border-right: 1px solid rgba(255,255,255,.22); font-weight: 700; font-size: .9rem; }
@@ -98,6 +105,8 @@ img { max-width: 100%; }
 .whatsapp-float { position: fixed; right: 22px; bottom: 22px; z-index: 40; display: flex; align-items: center; gap: 9px; background: #1eaa66; color: white; padding: 14px 19px; border-radius: 50px; box-shadow: 0 8px 28px #0003; font-weight: 800; }
 @media (max-width: 850px) {
   .nav-links { display: none; }
+  .hero-layout { grid-template-columns: 1fr; }
+  .hero-visual { min-height: 330px; height: 390px; }
   .product-grid { grid-template-columns: repeat(2,1fr); }
   .material-grid { grid-template-columns: repeat(2,1fr); }
   .delivery-panel, .quote-layout { grid-template-columns: 1fr; }
@@ -113,10 +122,12 @@ img { max-width: 100%; }
   .navbar { min-height: 68px; }
   .brand-name { font-size: .86rem; }
   .navbar > .btn { min-height: 42px; padding: 0 12px; font-size: .78rem; }
-  .hero { min-height: 590px; }
-  .hero-content { padding: 75px 0; }
+  .hero { min-height: auto; }
+  .hero-layout { grid-template-columns: 1fr; gap: 28px; padding: 56px 0 36px; }
+  .hero-content { padding: 0; }
   .hero h1 { font-size: clamp(2.7rem,13vw,4rem); }
   .hero p { font-size: .96rem; }
+  .hero-visual { min-height: 360px; height: 430px; }
   .product-grid { grid-template-columns: 1fr; }
   .product-image { height: 220px; }
   .material-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
