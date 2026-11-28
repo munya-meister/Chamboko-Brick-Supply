@@ -16,6 +16,17 @@ export const metadata: Metadata = {
   }
 };
 
+const paverStyles = [
+  { name: "Interlocking Pavers", image: "interlocking-pavers.jpg", description: "A versatile modular paving option for driveways, paths and outdoor areas.", tag: "Versatile choice" },
+  { name: "Zigzag / I-Shape Pavers", image: "zigzag-pavers.jpg", description: "Distinctive interlocking shapes often selected for areas that need a firm, patterned finish.", tag: "Driveways & parking" },
+  { name: "Rectangular Pavers", image: "rectangular-pavers.jpg", description: "A clean, classic format that can be laid in straight, staggered or herringbone patterns.", tag: "Classic layout" },
+  { name: "Cobblestone Pavers", image: "cobblestone-pavers.jpg", description: "A traditional stone-inspired look for paths, courtyards and feature areas.", tag: "Traditional style" },
+  { name: "Holland / Brick Pavers", image: "holland-pavers.jpg", description: "Brick-like rectangular units that create neat repeating patterns for outdoor surfaces.", tag: "Neat patterns" },
+  { name: "Hexagonal Pavers", image: "hexagonal-pavers.jpg", description: "Geometric six-sided units for distinctive garden paths, patios and feature spaces.", tag: "Geometric design" },
+  { name: "Flagstone-Style Pavers", image: "flagstone-pavers.jpg", description: "Irregular stone-inspired shapes for a more natural-looking patio or garden path.", tag: "Natural look" },
+  { name: "Grass / Permeable Grid Pavers", image: "grass-grid-pavers.jpg", description: "Open-grid paving concepts that can allow grass or ground cover between sections.", tag: "Green spaces" }
+];
+
 const uses = [
   { title: "Driveways & parking", description: "Explore paving options for home driveways, parking areas and entrances, with a finish suited to the character of your property.", icon: CarFront },
   { title: "Yards & courtyards", description: "Create a neat, practical outdoor surface around your home, rental property or business premises.", icon: Building2 },
@@ -51,6 +62,28 @@ export default function PaversPage() {
 
       <section className="section" style={{paddingTop:30}}>
         <div className="container">
+          <div className="pavers-intro">
+            <span className="eyebrow">Paver styles</span>
+            <h2>Explore different types of pavers.</h2>
+            <p>Browse popular paving styles and ideas for your project. These cards are a style guide, not a live stock list. Contact us to confirm which designs, colours, sizes and quantities are currently available.</p>
+          </div>
+          <div className="paver-style-grid">
+            {paverStyles.map((paver) => {
+              const enquiry = "Hello Chamboko Brick Supply, I am interested in " + paver.name + ". Please let me know if it is available, along with sizes, colours and pricing.";
+              return <article className="paver-style-card" key={paver.name}>
+                <div className="paver-style-image">
+                  <img src={"/images/" + paver.image} alt={paver.name + " paving style"} loading="lazy" />
+                  <span>{paver.tag}</span>
+                </div>
+                <div className="paver-style-copy">
+                  <h3>{paver.name}</h3>
+                  <p>{paver.description}</p>
+                  <a href={"https://wa.me/" + phone + "?text=" + encodeURIComponent(enquiry)}>Enquire about this style <ArrowRight size={15}/></a>
+                </div>
+              </article>;
+            })}
+          </div>
+          <div className="pavers-image-note">Add the photographs to <code>public/images/</code> using the exact filenames listed in the README.</div>
           <div className="pavers-intro">
             <span className="eyebrow">Find the right application</span>
             <h2>Where are you planning to pave?</h2>
