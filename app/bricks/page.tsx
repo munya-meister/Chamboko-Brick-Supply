@@ -35,7 +35,7 @@ export default function BricksPage() {
       <div className="pavers-intro"><span className="eyebrow">Browse brick types</span><h2>Building bricks and rustic finishes.</h2><p>Explore the range below. Prices are indicative of the supplied price list, quoted per 1,000 bricks, and must be reconfirmed before ordering. Availability is confirmed when you request a quotation.</p></div>
       <div className="catalogue-grid">{bricks.map((brick) => <article className="catalogue-card" key={brick.name}>
         <div className="catalogue-image"><img src={"/images/" + brick.image} alt={brick.name} loading="lazy"/>{brick.tag && <span>{brick.tag}</span>}</div>
-        <div className="catalogue-card-copy"><h3>{brick.name}</h3><p>{brick.description}</p><div className="catalogue-price">{brick.price}<small> / 1,000 bricks</small></div></div>
+        <div className="catalogue-card-copy"><h3>{brick.name}</h3><p>{brick.description}</p><div className="catalogue-price">{brick.price}<small> / 1,000 bricks</small></div><Link className="catalogue-card-action" href={"/#quote"}>Enquire about {brick.name} <ArrowRight size={15}/></Link></div>
       </article>)}</div>
       <p className="catalogue-note">Photographs are added by Chamboko. If an image is not yet available, upload the matching file into <code>public/images/</code>.</p>
       <div className="catalogue-bottom-cta"><div><span className="eyebrow">Planning your build?</span><h2>Need help estimating your brick order?</h2><p>Use the quotation form to tell us the brick type, quantity and delivery location. Transport is calculated according to distance.</p></div><Link className="btn btn-primary" href="/#quote">Request a quotation <ArrowRight size={16}/></Link></div>
