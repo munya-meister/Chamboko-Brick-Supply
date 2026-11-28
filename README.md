@@ -35,6 +35,21 @@ Set this environment variable in Vercel before production launch:
 
 The sitemap and sitemap reference in robots.txt are generated from this value. Do not use a guessed domain.
 
+## Product image files
+
+Place the following image files in `public/images/`. The website references these exact paths:
+
+- `hero-bricks.jpg` — homepage hero photograph
+- `semi-common-bricks.jpg` — Semi-Common Bricks
+- `heart-common-bricks.jpg` — Heart Common Bricks
+- `willdale-bricks.jpg` — Willdale Bricks
+- `load-bearing-bricks.jpg` — Load-Bearing Bricks
+- `red-dark-rustic-bricks.jpg` — Red / Dark Rustic Bricks
+- `plum-rustic-bricks.jpg` — Plum Rustic Bricks
+- `blue-rustic-bricks.jpg` — Blue Rustic Bricks
+
+Use the exact filenames and JPG extension, or update the corresponding paths in `app/page.tsx`. Until the files are uploaded, those image locations will show as missing.
+
 ## Before launch
 
 - Confirm the official website domain and set `NEXT_PUBLIC_SITE_URL`.
