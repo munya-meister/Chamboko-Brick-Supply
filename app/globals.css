@@ -56,6 +56,13 @@ img { max-width: 100%; }
 .hero p { max-width: 620px; color: #f4eee5; font-size: clamp(.98rem,1.35vw,1.12rem); line-height: 1.75; text-shadow: 0 2px 12px rgba(0,0,0,.25); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .hero-note { margin-top: 28px; color: #f3e6d7; font-size: .84rem; text-shadow: 0 2px 10px rgba(0,0,0,.4); }
+.hero-floating-card { position: absolute; right: max(6vw, calc((100vw - 1160px)/2)); top: 50%; width: clamp(245px, 29vw, 365px); aspect-ratio: 4 / 4.5; transform: translateY(-50%) rotate(3deg); overflow: hidden; border: 8px solid rgba(255,250,242,.94); border-radius: 5px; box-shadow: 0 24px 65px rgba(0,0,0,.42); z-index: 1; }
+.hero-floating-card img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.hero-floating-caption { position: absolute; inset: auto 0 0; display: grid; gap: 5px; padding: 35px 17px 16px; color: #fffaf2; background: linear-gradient(transparent,rgba(20,22,20,.88)); }
+.hero-floating-caption span { color: #ffd0a0; font-size: .65rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+.hero-floating-caption strong { font: 800 1rem 'Manrope',sans-serif; }
+.hero-content { position: relative; z-index: 2; max-width: 690px; }
+
 .hero-visual { position: relative; min-height: 510px; height: min(60vw,590px); overflow: hidden; border-radius: 5px; box-shadow: 0 28px 70px #0005; }
 .hero-visual::after { content: ''; position: absolute; inset: 45% 0 0; background: linear-gradient(transparent,rgba(15,18,16,.78)); }
 .hero-visual img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
@@ -106,7 +113,7 @@ img { max-width: 100%; }
 .whatsapp-float { position: fixed; right: 22px; bottom: 22px; z-index: 40; display: flex; align-items: center; gap: 9px; background: #1eaa66; color: white; padding: 14px 19px; border-radius: 50px; box-shadow: 0 8px 28px #0003; font-weight: 800; }
 @media (max-width: 850px) {
   .nav-links { display: none; }
-  .hero-layout { grid-template-columns: 1fr; }
+  .hero-layout { grid-template-columns: 1fr; }\n  .hero-floating-card { right: 5%; width: 230px; top: auto; bottom: 24px; transform: rotate(3deg); aspect-ratio: 4 / 3.2; }\n  .hero-content { max-width: 66%; }
   .hero-visual { min-height: 330px; height: 390px; }
   .product-grid { grid-template-columns: repeat(2,1fr); }
   .material-grid { grid-template-columns: repeat(2,1fr); }
@@ -125,7 +132,7 @@ img { max-width: 100%; }
   .navbar > .btn { min-height: 42px; padding: 0 12px; font-size: .78rem; }
   .hero { min-height: calc(100svh - 68px); background-position: 58% center; }
   .hero-layout { display: flex; align-items: center; width: calc(100% - 32px); min-height: calc(100svh - 68px); padding: 34px 0; }
-  .hero-content { padding: 0; }
+  .hero-content { padding: 0; max-width: 100%; }\n  .hero-floating-card { width: 118px; right: 2px; bottom: 18px; border-width: 4px; aspect-ratio: 1 / 1.12; }\n  .hero-floating-caption { padding: 20px 7px 7px; gap: 2px; }\n  .hero-floating-caption span { font-size: .43rem; }\n  .hero-floating-caption strong { font-size: .58rem; }\n  .hero-note { max-width: calc(100% - 120px); }
   .hero h1 { font-size: clamp(2.55rem,12vw,4rem); margin: 16px 0; }
   .hero p { font-size: .94rem; line-height: 1.65; }
   .hero-actions { margin-top: 22px; }
