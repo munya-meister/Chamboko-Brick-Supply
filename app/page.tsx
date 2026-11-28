@@ -48,8 +48,7 @@ export default function Home() {
       <header className="site-header">
         <div className="container navbar">
           <a className="brand" href="#" aria-label="Chamboko Brick Supply home">
-            <span className="brand-mark">C</span>
-            <span className="brand-name">CHAMBOKO<span>BRICK SUPPLY</span></span>
+            <img className="brand-logo" src="/images/cbs-logo-transparent.png" alt="CBS — Chamboko Brick Supply" />
           </a>
           <nav className="nav-links" aria-label="Main navigation">
             <a href="#products">Bricks</a><a href="#aggregates">Sand & Stones</a><a href="#pavers">Pavers</a><a href="#delivery">Delivery</a><a href="#about">About</a>
