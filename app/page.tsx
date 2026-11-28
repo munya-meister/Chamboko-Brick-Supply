@@ -5,13 +5,13 @@ import { ArrowRight, CheckCircle2, Truck, PackageCheck, MapPin, Phone, MessageCi
 
 const phone = "263786983153";
 const products = [
-  { name: "Semi-Common Bricks", price: "$55", unit: "/1,000 bricks", note: "Semi-common bricks for general building projects.", image: "/images/semi-common-bricks.jpg" },
-  { name: "Heart Common Bricks", price: "$95", unit: "/1,000 bricks", note: "Heart common bricks for your construction requirements.", image: "/images/heart-common-bricks.jpg" },
-  { name: "Willdale Bricks", price: "$130", unit: "/1,000 bricks", note: "Willdale bricks, marked as the best seller on the supplied price list.", image: "/images/willdale-bricks.jpg", badge: "BEST SELLER" },
-  { name: "Load-Bearing Bricks", price: "$161", unit: "/1,000 bricks", note: "Load-bearing bricks, marked as the strongest option on the supplied price list.", image: "/images/load-bearing-bricks.jpg" },
-  { name: "Red / Dark Rustic Bricks", price: "$335", unit: "/1,000 bricks", note: "Red and dark rustic bricks for distinctive finishes.", image: "/images/red-dark-rustic-bricks.jpg" },
-  { name: "Plum Rustic Bricks", price: "$500", unit: "/1,000 bricks", note: "Plum rustic bricks for decorative building finishes.", image: "/images/plum-rustic-bricks.jpg" },
-  { name: "Blue Rustic Bricks", price: "$850", unit: "/1,000 bricks", note: "Blue rustic bricks from the supplied price list.", image: "/images/blue-rustic-bricks.jpg" }
+  { name: "Semi-Common Bricks", price: "$55", unit: "/1,000 bricks", note: "Semi-common bricks for general building projects.", image: "https://images.unsplash.com/photo-1590725140246-20ac139c7f9a?auto=format&fit=crop&w=900&q=80" },
+  { name: "Heart Common Bricks", price: "$95", unit: "/1,000 bricks", note: "Heart common bricks for your construction requirements.", image: "https://images.unsplash.com/photo-1605000797499-95a51c5269ae?auto=format&fit=crop&w=900&q=80" },
+  { name: "Willdale Bricks", price: "$130", unit: "/1,000 bricks", note: "Willdale bricks, marked as the best seller on the supplied price list.", image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=80", badge: "BEST SELLER" },
+  { name: "Load-Bearing Bricks", price: "$161", unit: "/1,000 bricks", note: "Load-bearing bricks, marked as the strongest option on the supplied price list.", image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80" },
+  { name: "Red / Dark Rustic Bricks", price: "$335", unit: "/1,000 bricks", note: "Red and dark rustic bricks for distinctive finishes.", image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" },
+  { name: "Plum Rustic Bricks", price: "$500", unit: "/1,000 bricks", note: "Plum rustic bricks for decorative building finishes.", image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" },
+  { name: "Blue Rustic Bricks", price: "$850", unit: "/1,000 bricks", note: "Blue rustic bricks from the supplied price list.", image: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80" }
 ];
 const materials = [
   { name: "Pitsand", price: "$10", unit: "per cubic" },
