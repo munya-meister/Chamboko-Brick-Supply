@@ -89,7 +89,9 @@ img { max-width: 100%; }
 .delivery-copy { padding: clamp(32px, 6vw, 75px); }
 .delivery-copy h2 { margin: 14px 0; font: 800 clamp(2rem,4vw,3.5rem)/1.05 'Manrope', sans-serif; letter-spacing: -.05em; }
 .delivery-copy p { color: #d0d0c9; line-height: 1.8; }
-.delivery-image { min-height: 390px; background-position: center; background-size: cover; background-repeat: no-repeat; }\n.paving-image { background-image: url('/images/paving-solutions.jpg'); }\n.transport-image { background-image: url('/images/transport-delivery.jpg'); }
+.delivery-image { min-height: 390px; background-position: center; background-size: cover; background-repeat: no-repeat; }
+.paving-image { background-image: url('/images/paving-solutions.jpg'); }
+.transport-image { background-image: url('/images/transport-delivery.jpg'); }
 .feature-list { display: grid; gap: 13px; margin: 25px 0; color: #e7e5df; }
 .feature-list span::before { content: '✓'; color: #e18b65; font-weight: 900; margin-right: 10px; }
 .material-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; }
@@ -113,7 +115,9 @@ img { max-width: 100%; }
 .whatsapp-float { position: fixed; right: 22px; bottom: 22px; z-index: 40; display: flex; align-items: center; gap: 9px; background: #1eaa66; color: white; padding: 14px 19px; border-radius: 50px; box-shadow: 0 8px 28px #0003; font-weight: 800; }
 @media (max-width: 850px) {
   .nav-links { display: none; }
-  .hero-layout { grid-template-columns: 1fr; }\n  .hero-floating-card { right: 5%; width: 230px; top: auto; bottom: 24px; transform: rotate(3deg); aspect-ratio: 4 / 3.2; }\n  .hero-content { max-width: 66%; }
+  .hero-layout { grid-template-columns: 1fr; }
+  .hero-floating-card { right: 5%; width: 230px; top: auto; bottom: 24px; transform: rotate(3deg); aspect-ratio: 4 / 3.2; }
+  .hero-content { max-width: 66%; }
   .hero-visual { min-height: 330px; height: 390px; }
   .product-grid { grid-template-columns: repeat(2,1fr); }
   .material-grid { grid-template-columns: repeat(2,1fr); }
@@ -132,7 +136,12 @@ img { max-width: 100%; }
   .navbar > .btn { min-height: 42px; padding: 0 12px; font-size: .78rem; }
   .hero { min-height: calc(100svh - 68px); background-position: 58% center; }
   .hero-layout { display: flex; align-items: center; width: calc(100% - 32px); min-height: calc(100svh - 68px); padding: 34px 0; }
-  .hero-content { padding: 0; max-width: 100%; }\n  .hero-floating-card { width: 118px; right: 2px; bottom: 18px; border-width: 4px; aspect-ratio: 1 / 1.12; }\n  .hero-floating-caption { padding: 20px 7px 7px; gap: 2px; }\n  .hero-floating-caption span { font-size: .43rem; }\n  .hero-floating-caption strong { font-size: .58rem; }\n  .hero-note { max-width: calc(100% - 120px); }
+  .hero-content { padding: 0; max-width: 100%; }
+  .hero-floating-card { width: 118px; right: 2px; bottom: 18px; border-width: 4px; aspect-ratio: 1 / 1.12; }
+  .hero-floating-caption { padding: 20px 7px 7px; gap: 2px; }
+  .hero-floating-caption span { font-size: .43rem; }
+  .hero-floating-caption strong { font-size: .58rem; }
+  .hero-note { max-width: calc(100% - 120px); }
   .hero h1 { font-size: clamp(2.55rem,12vw,4rem); margin: 16px 0; }
   .hero p { font-size: .94rem; line-height: 1.65; }
   .hero-actions { margin-top: 22px; }
