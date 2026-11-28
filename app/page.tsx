@@ -46,10 +46,6 @@ export default function Home() {
   return (
     <>
       <header className="site-header">
-        <div className="container topline">
-          <span>Mt Hampden, Westgate · Zimbabwe</span>
-          <span>Call / WhatsApp: <a href="tel:+263786983153">+263 78 698 3153</a></span>
-        </div>
         <div className="container navbar">
           <a className="brand" href="#" aria-label="Chamboko Brick Supply home">
             <span className="brand-mark">C</span>
