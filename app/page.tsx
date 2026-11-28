@@ -71,10 +71,7 @@ export default function Home() {
               </div>
               <div className="hero-note">Mt Hampden, Westgate · Delivery available · Cash on delivery</div>
             </div>
-            <div className="hero-visual">
-              <img src="/images/hero-bricks.jpg" alt="Stacked construction bricks ready for building projects" fetchPriority="high"/>
-              <div className="hero-image-caption"><strong>Materials for the next stage.</strong><span>Bricks • Aggregates • Paving</span></div>
-            </div>
+
           </div>
         </section>
 
