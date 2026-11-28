@@ -74,7 +74,7 @@ export default function PaversPage() {
                 <div className="paver-style-copy">
                   <h3>{paver.name}</h3>
                   <p>{paver.description}</p>
-                  <span className="paver-style-detail">Ask about sizes, colours and availability in your quotation.</span>
+                  <Link className="catalogue-card-action" href="/#quote">Enquire about {paver.name} <ArrowRight size={15}/></Link>
                 </div>
               </article>;
             })}
@@ -113,7 +113,7 @@ export default function PaversPage() {
           <div className="footer-grid">
             <div><Link className="brand" href="/"><img className="brand-logo" src="/images/cbs-logo-transparent.png" alt="Chamboko Brick Supply"/></Link><p>Bricks, pavers and construction materials. Delivery available from Mt Hampden, Westgate, Zimbabwe.</p></div>
             <div><h3>Explore</h3><p><Link href="/#products">Bricks</Link><br/><Link href="/#aggregates">Sand & Stones</Link><br/><Link href="/pavers">Paving Solutions</Link><br/><Link href="/#delivery">Delivery & Transport</Link></p></div>
-            <div><h3>Contact</h3><p>Mt Hampden, Westgate, Zimbabwe<br/><a href="tel:+263786983153">+263 78 698 3153</a><br/><a href={whatsapp}>WhatsApp our team</a></p></div>
+            <div><h3>Contact</h3><p>Mt Hampden, Westgate, Zimbabwe<br/><a href="tel:+263786983153">+263 78 698 3153</a><br/><Link href="/#quote">Request a quotation</Link></p></div>
           </div>
           <div className="footer-bottom">© {new Date().getFullYear()} Chamboko Brick Supply. All rights reserved.</div>
         </div>
