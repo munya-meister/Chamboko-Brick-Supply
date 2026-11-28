@@ -67,3 +67,17 @@ Mt Hampden, Westgate, Zimbabwe
 Phone / WhatsApp: +263 78 698 3153
 
 Prices shown on the website reflect the supplied price list and should be reconfirmed before orders are accepted.
+### Paver gallery images
+
+Add these optional paver photos to `public/images/` using the exact filenames below. Each filename maps to its matching card on `/pavers`.
+
+- `interlocking-pavers.jpg`
+- `zigzag-pavers.jpg`
+- `rectangular-pavers.jpg`
+- `cobblestone-pavers.jpg`
+- `holland-pavers.jpg`
+- `hexagonal-pavers.jpg`
+- `flagstone-pavers.jpg`
+- `grass-grid-pavers.jpg`
+
+The gallery describes common paver styles; it does not confirm current Chamboko stock. Confirm availability, sizes and prices before advertising a style as available.
