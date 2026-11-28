@@ -27,16 +27,23 @@ npm start
 
 ## Deployment
 
-Import this GitHub repository into Vercel. Vercel should detect Next.js automatically. No environment variables are required for the current static website and WhatsApp quotation flow.
+Import this GitHub repository into Vercel. Vercel should detect Next.js automatically.
+
+Set this environment variable in Vercel before production launch:
+
+- `NEXT_PUBLIC_SITE_URL`: the final canonical website URL, including `https://` and without a trailing slash.
+
+The sitemap and sitemap reference in robots.txt are generated from this value. Do not use a guessed domain.
 
 ## Before launch
 
-- Confirm the official website domain and update the canonical URL in metadata, sitemap and robots.
+- Confirm the official website domain and set `NEXT_PUBLIC_SITE_URL`.
 - Replace temporary stock photography with real Chamboko product, yard and delivery photographs.
 - Confirm paver stock, specifications and prices before publishing them as available products.
 - Confirm delivery coverage, transport terms and current prices with the business.
 - Connect and verify the Google Business Profile and Google Search Console property.
 - Add a privacy notice if enquiry details are later stored by the website.
+- Run a production build and test the enquiry flow on mobile and desktop.
 
 ## Business contact
 
