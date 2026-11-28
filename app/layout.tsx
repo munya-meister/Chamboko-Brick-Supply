@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-const siteUrl = "https://chambokobricksupply.co.zw";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
   title: {
     default: "Chamboko Brick Supply | Bricks, Pavers & Building Materials in Zimbabwe",
     template: "%s | Chamboko Brick Supply"
   },
   description:
-    "Source quality bricks, pavers, sand and construction stones from Chamboko Brick Supply. Based in Mt Hampden, serving customers across Zimbabwe with delivery available.",
+    "Source bricks, sand and construction stones from Chamboko Brick Supply in Mt Hampden, Westgate, Zimbabwe. Ask about pavers and arrange delivery to your site.",
   applicationName: "Chamboko Brick Supply",
   keywords: [
+    "Chamboko Brick Supply",
     "brick suppliers in Zimbabwe",
     "bricks for sale in Harare",
     "pavers suppliers Zimbabwe",
@@ -28,13 +29,12 @@ export const metadata: Metadata = {
     siteName: "Chamboko Brick Supply",
     title: "Chamboko Brick Supply | Quality Materials. Reliable Delivery.",
     description:
-      "Bricks, pavers, sand and construction aggregates, with delivery available across Zimbabwe.",
-    url: siteUrl
+      "Bricks, sand and construction aggregates from Mt Hampden, Westgate. Ask about pavers and delivery."
   },
   twitter: {
     card: "summary_large_image",
     title: "Chamboko Brick Supply",
-    description: "Quality building materials. Reliable delivery across Zimbabwe."
+    description: "Quality building materials. Reliable delivery."
   },
   robots: { index: true, follow: true }
 };
@@ -45,16 +45,14 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     "@type": "LocalBusiness",
     name: "Chamboko Brick Supply",
     description:
-      "Supplier of bricks, pavers, sand and construction stones, with delivery available across Zimbabwe.",
+      "Supplier of bricks, sand and construction stones in Mt Hampden, Westgate, Zimbabwe. Pavers and delivery enquiries are welcome.",
     telephone: "+263786983153",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Mount Hampden",
       addressRegion: "Harare",
       addressCountry: "ZW"
-    },
-    areaServed: { "@type": "Country", name: "Zimbabwe" },
-    priceRange: "$$"
+    }
   };
 
   return (
