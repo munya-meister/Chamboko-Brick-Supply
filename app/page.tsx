@@ -219,13 +219,25 @@ export default function Home() {
       </main>
 
       <footer className="footer">
-        <div className="container">
-          <div className="footer-grid">
-            <div><a className="brand" href="/"><img className="brand-logo" src="/images/cbs-logo-transparent.png" alt="Chamboko Brick Supply"/></a><p>Quality bricks, pavers and construction materials. Delivery available, with transport calculated according to distance.</p></div>
-            <div><h3>Explore</h3><p><a href="/bricks">Bricks</a><br/><a href="/sand">Sand & Stones</a><br/><a href="#pavers">Pavers</a><br/><a href="#delivery">Delivery & Transport</a></p></div>
-            <div><h3>Contact</h3><p>Mt Hampden, Westgate, Zimbabwe<br/><a href="tel:+263786983153">+263 78 698 3153</a><br/><a href={"https://wa.me/"+phone}>WhatsApp our team</a></p></div>
+        <div className="footer-main">
+          <div className="container footer-grid">
+            <div className="footer-brand-column">
+              <a className="brand" href="/" aria-label="Chamboko Brick Supply home"><img className="brand-logo" src="/images/cbs-logo-transparent.png" alt="Chamboko Brick Supply"/></a>
+              <p>Building materials for people creating something lasting. Quality bricks, pavers, sand and aggregates, with delivery arranged to your site.</p>
+              <div className="footer-social" aria-label="Contact channels">
+                <a href={"https://wa.me/"+phone} aria-label="WhatsApp Chamboko Brick Supply"><MessageCircle size={17}/></a>
+                <a href="tel:+263786983153" aria-label="Call Chamboko Brick Supply"><Phone size={17}/></a>
+              </div>
+            </div>
+            <div className="footer-column"><h3>Products</h3><a href="/bricks">Brick Collection</a><a href="/pavers">Paving Solutions</a><a href="/sand">Sand & Aggregates</a><a href="#delivery">Transport & Delivery</a></div>
+            <div className="footer-column"><h3>Resources</h3><a href="#quote">Request a Quote</a><a href="#products">Product Pricing</a><a href="#delivery">Delivery Information</a><a href="#about">Why Chamboko</a></div>
+            <div className="footer-column"><h3>Company</h3><a href="#about">About Us</a><a href="#quote">Contact</a><span>Mt Hampden, Westgate</span><a href="tel:+263786983153">+263 78 698 3153</a></div>
           </div>
-          <div className="footer-bottom">© {new Date().getFullYear()} Chamboko Brick Supply. All rights reserved.</div>
+          <div className="container footer-copyright">© {new Date().getFullYear()} Chamboko Brick Supply. All rights reserved.</div>
+        </div>
+        <div className="footer-landscape" aria-label="Chamboko Brick Supply building materials">
+          <div className="footer-landscape-word" aria-hidden="true">CHAMBOKO</div>
+          <div className="footer-landscape-caption">BUILDING THE FOUNDATION OF WHAT'S NEXT.</div>
         </div>
       </footer>
       <a className="whatsapp-float" href={"https://wa.me/"+phone+"?text="+encodeURIComponent("Hello Chamboko Brick Supply, I would like to make an enquiry.")} target="_blank" rel="noreferrer"><MessageCircle size={20}/> WhatsApp</a>
