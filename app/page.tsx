@@ -116,7 +116,7 @@ export default function Home() {
                     <p>{product.note}</p>
                     <div className="product-bottom">
                       <div className="price">{product.price}<small>{product.unit}</small></div>
-                      <a className="btn btn-whatsapp-card" href={"https://wa.me/"+phone+"?text="+encodeURIComponent("Hello Chamboko Brick Supply, I would like a quotation for "+product.name+". Please share availability and delivery costs.")} target="_blank" rel="noreferrer"><MessageCircle size={16}/> Enquire on WhatsApp</a>
+                      <a className="btn btn-whatsapp-card" href={"https://wa.me/"+phone+"?text="+encodeURIComponent("Hello Chamboko Brick Supply, I would like a quotation for "+product.name+". Please share availability and delivery costs.")} target="_blank" rel="noreferrer"><MessageCircle size={16}/> Enquire</a>
                     </div>
                   </div>
                 </article>
