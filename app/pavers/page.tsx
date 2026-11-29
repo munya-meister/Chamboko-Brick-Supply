@@ -79,7 +79,7 @@ export default function PaversPage() {
               </article>;
             })}
           </div>
-          <div className="pavers-image-note">Add the photographs to <code>public/images/</code> using the exact filenames listed in the README.</div>
+          
           <div className="pavers-intro">
             <span className="eyebrow">Find the right application</span>
             <h2>Where are you planning to pave?</h2>
