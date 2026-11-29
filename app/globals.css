@@ -257,3 +257,11 @@ img { max-width: 100%; }
 .catalogue-card-action { display: inline-flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--terracotta); font-size: .84rem; font-weight: 800; text-decoration: none; transition: color .2s, gap .2s; }
 .catalogue-card-action:hover { color: var(--ink); gap: 14px; }
 .paver-style-copy .catalogue-card-action { margin-top: 16px; }
+
+
+/* Clear direct WhatsApp action on homepage brick cards */
+.btn-whatsapp-card { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; padding: 0 15px; border: 1px solid #168b55; border-radius: 4px; background: #168b55; color: #fff !important; font-size: .82rem; font-weight: 800; line-height: 1; white-space: nowrap; text-decoration: none; box-shadow: 0 3px 10px rgba(22,139,85,.16); transition: background .2s, transform .2s, box-shadow .2s; }
+.btn-whatsapp-card:hover { background: #106d42; transform: translateY(-2px); box-shadow: 0 7px 17px rgba(22,139,85,.23); }
+.product-bottom { align-items: center; flex-wrap: wrap; }
+.btn-whatsapp-card svg { flex: 0 0 auto; }
+@media (max-width: 560px) { .btn-whatsapp-card { width: 100%; } }
