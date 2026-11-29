@@ -51,7 +51,7 @@ export default function Home() {
             <img className="brand-logo" src="/images/cbs-logo-transparent.png" alt="CBS — Chamboko Brick Supply" />
           </a>
           <nav className="nav-links" aria-label="Main navigation">
-            <a href="/bricks">Bricks</a><a href="/sand">Sand & Stones</a><a href="#pavers">Pavers</a><a href="#delivery">Delivery</a><a href="#about">About</a>
+            <a href="#products">Bricks</a><a href="/sand">Sand & Stones</a><a href="#pavers">Pavers</a><a href="#delivery">Delivery</a><a href="#about">About</a>
           </nav>
           <a className="btn btn-primary" href="#quote">Get a Quote <ArrowRight size={16}/></a>
         </div>
@@ -65,7 +65,7 @@ export default function Home() {
               <h1>Build with confidence.<br/><span>We'll deliver.</span></h1>
               <p>Bricks, pavers, sand and construction stones for projects of every scale. Get a clear materials quotation and arrange delivery directly to your site.</p>
               <div className="hero-actions">
-                <a className="btn btn-primary" href="/bricks">Explore Products <ArrowRight size={17}/></a>
+                <a className="btn btn-primary" href="#products">Explore Products <ArrowRight size={17}/></a>
                 <a className="btn btn-outline" href="#quote">Request a Quotation</a>
               </div>
               <div className="hero-note">Mt Hampden, Westgate · Delivery available · Cash on delivery</div>
@@ -116,7 +116,7 @@ export default function Home() {
                     <p>{product.note}</p>
                     <div className="product-bottom">
                       <div className="price">{product.price}<small>{product.unit}</small></div>
-                      <a className="text-link" href="/bricks">View details <ArrowRight size={14}/></a>
+                      <a className="btn btn-whatsapp-card" href={"https://wa.me/"+phone+"?text="+encodeURIComponent("Hello Chamboko Brick Supply, I would like a quotation for "+product.name+". Please share availability and delivery costs.")} target="_blank" rel="noreferrer"><MessageCircle size={16}/> Enquire on WhatsApp</a>
                     </div>
                   </div>
                 </article>
@@ -229,7 +229,7 @@ export default function Home() {
                 <a href="tel:+263786983153" aria-label="Call Chamboko Brick Supply"><Phone size={17}/></a>
               </div>
             </div>
-            <div className="footer-column"><h3>Products</h3><a href="/bricks">Brick Collection</a><a href="/pavers">Paving Solutions</a><a href="/sand">Sand & Aggregates</a><a href="#delivery">Transport & Delivery</a></div>
+            <div className="footer-column"><h3>Products</h3><a href="#products">Brick Collection</a><a href="/pavers">Paving Solutions</a><a href="/sand">Sand & Aggregates</a><a href="#delivery">Transport & Delivery</a></div>
             <div className="footer-column"><h3>Resources</h3><a href="#quote">Request a Quote</a><a href="#products">Product Pricing</a><a href="#delivery">Delivery Information</a><a href="#about">Why Chamboko</a></div>
             <div className="footer-column"><h3>Company</h3><a href="#about">About Us</a><a href="#quote">Contact</a><span>Mt Hampden, Westgate</span><a href="tel:+263786983153">+263 78 698 3153</a></div>
           </div>
