@@ -74,7 +74,7 @@ export default function PaversPage() {
                 <div className="paver-style-copy">
                   <h3>{paver.name}</h3>
                   <p>{paver.description}</p>
-                  <Link className="catalogue-card-action" href="/#quote">Enquire about {paver.name} <ArrowRight size={15}/></Link>
+                  <Link className="catalogue-card-action" href="/#quote">Enquire <ArrowRight size={15}/></Link>
                 </div>
               </article>;
             })}
