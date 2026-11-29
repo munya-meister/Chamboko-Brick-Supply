@@ -20,7 +20,7 @@ export default function SandPage() {
   return <main className="catalogue-page">
     <header className="site-header"><div className="container navbar">
       <Link className="brand" href="/" aria-label="Chamboko Brick Supply home"><img className="brand-logo" src="/images/cbs-logo-transparent.png" alt="CBS — Chamboko Brick Supply"/></Link>
-      <nav className="nav-links" aria-label="Main navigation"><Link href="/bricks">Bricks</Link><Link href="/sand">Sand & Stones</Link><Link href="/pavers">Pavers</Link><Link href="/#delivery">Delivery</Link></nav>
+      <nav className="nav-links" aria-label="Main navigation"><Link href="/#products">Bricks</Link><Link href="/sand">Sand & Stones</Link><Link href="/pavers">Pavers</Link><Link href="/#delivery">Delivery</Link></nav>
       <Link className="btn btn-primary" href="/#quote">Request a Quote <ArrowRight size={16}/></Link>
     </div></header>
     <section className="catalogue-hero sand-catalogue-hero"><div className="container catalogue-hero-copy">
@@ -34,12 +34,12 @@ export default function SandPage() {
         <div className="catalogue-image"><img src={"/images/" + item.image} alt={item.name + " construction aggregate"} loading="lazy"/><span>{item.tag}</span></div>
         <div className="catalogue-card-copy"><h3>{item.name}</h3><p>{item.description}</p><div className="catalogue-price">{item.price}<small> / cubic</small></div><Link className="catalogue-card-action" href={"/#quote"}>Enquire about {item.name} <ArrowRight size={15}/></Link></div>
       </article>)}</div>
-      <p className="catalogue-note">Add your own photographs to <code>public/images/</code> using the exact filenames shown in the README.</p>
+      
       <div className="catalogue-bottom-cta"><div><span className="eyebrow">Materials & transport</span><h2>Get a quotation for your site.</h2><p>Tell us the material, quantity and delivery location. Transport is calculated according to distance, so include your suburb or project location.</p></div><Link className="btn btn-primary" href="/#quote">Request a quotation <ArrowRight size={16}/></Link></div>
     </div></section>
     <footer className="footer"><div className="container footer-grid">
       <div><Link className="brand" href="/"><img className="brand-logo" src="/images/cbs-logo-transparent.png" alt="Chamboko Brick Supply"/></Link><p>Bricks, pavers and construction materials. Mt Hampden, Westgate, Zimbabwe.</p></div>
-      <div><h3>Explore</h3><p><Link href="/bricks">Brick Collection</Link><br/><Link href="/sand">Sand & Aggregates</Link><br/><Link href="/pavers">Paving Solutions</Link></p></div>
+      <div><h3>Explore</h3><p><Link href="/#products">Brick Collection</Link><br/><Link href="/sand">Sand & Aggregates</Link><br/><Link href="/pavers">Paving Solutions</Link></p></div>
       <div><h3>Contact</h3><p><a href="tel:+263786983153">+263 78 698 3153</a><br/><Link href="/#quote">Request a quotation</Link></p></div>
     </div></footer>
   </main>;
